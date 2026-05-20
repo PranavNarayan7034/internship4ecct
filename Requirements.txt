@@ -1,0 +1,10 @@
+Expertzlab-Asianet : Net33@Key
+
+Data → pandas  → table : dataframe → insights 
+
+
+
+
+A code   --> centralize folder (git)  --->  Github (repo : login(branch))
+B code   -->     " "                  --->  Github (repo : signup(branch))
+
